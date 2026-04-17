@@ -1,0 +1,28 @@
+# Web Framework
+fastapi==0.111.0
+uvicorn==0.30.1
+
+# Gmail API
+google-api-python-client==2.137.0
+google-auth==2.32.0
+google-auth-oauthlib==1.2.1
+
+# Env + Config
+python-dotenv==1.0.1
+
+# Data Models
+pydantic==2.8.2
+
+# HTTP (useful later)
+httpx==0.27.0
+
+# File handling / parsing (future-safe)
+python-multipart==0.0.9
+
+#UI
+streamlit==1.35.0
+
+# Dev Tools (optional but recommended)
+black==24.4.2
+isort==5.13.2
+pytest==8.2.2
